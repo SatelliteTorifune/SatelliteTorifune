@@ -1,7 +1,8 @@
-*[I fix things as a programmer](https://github.com/SatelliteTorifune)*
+*I fix things as a programmer*
+[絶対的一方通行](https://www.youtube.com/watch?v=ECwe8cOcUMU&list=RDECwe8cOcUMU)
 
-##[絶対的一方通行](https://www.youtube.com/watch?v=ECwe8cOcUMU&list=RDECwe8cOcUMU)
-######_Space Shrine in Dream_
+
+_Space Shrine in Dream_
 <!--
 **SatelliteTorifune/SatelliteTorifune** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
