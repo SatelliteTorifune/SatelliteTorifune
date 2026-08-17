@@ -1,5 +1,13 @@
-## Hi there 👋
+*[I fix things as a programmer](https://github.com/SatelliteTorifune)*
 
+
+![](https://hits.sh/www.simplerockets.com/u/SatelliteTorifune.svg?style=for-the-badge&amp;label=Profile%20Views&amp;color=d3d7da&amp;labelColor=292929&amp;logo=startrek,alt="https://hits.sh/www.simplerockets.com/u/SatelliteTorifune/">)
+
+[![](https://jundroo.blob.core.windows.net/simplerockets/files/2025/7/31/NkCI4k/UserView-1.jpg)](https://upload.thbwiki.cc/5/5f/hr07_01.mp3)
+
+####[Let it all out of You](https://www.youtube.com/watch?v=OjYskFbYJTI&list=RDOjYskFbYJTI)
+#####[絶対的一方通行](https://www.youtube.com/watch?v=ECwe8cOcUMU&list=RDECwe8cOcUMU)
+######_Space Shrine in Dream_
 <!--
 **SatelliteTorifune/SatelliteTorifune** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
