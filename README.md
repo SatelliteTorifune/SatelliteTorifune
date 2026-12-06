@@ -1,8 +1,10 @@
 *I fix things as a programmer*
 
 
-[絶対的一方通行](https://www.youtube.com/watch?v=ECwe8cOcUMU&list=RDECwe8cOc[UMU)
 
+[![](https://jundroo.blob.core.windows.net/simplerockets/files/2025/7/31/NkCI4k/UserView-1.jpg)](https://upload.thbwiki.cc/5/59/hr07_08.mp3)
+
+[Let it all out of You](https://www.youtube.com/watch?v=OjYskFbYJTI&list=RDOjYskFbYJTI)
 
 [_Space Shrine in Dream_](https://upload.thbwiki.cc/5/5f/hr07_01.mp3)
 <!--
